@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v1.4.23
 
 - chore: update Go to 1.27.5 and github.com/bborbe/collection to v1.21.11, github.com/onsi/ginkgo/v2 to v2.35.0
 
